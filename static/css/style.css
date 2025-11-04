@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    background-color: aqua;
+    padding: 15px;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+/*responsive design*/
+@media(max-width:600px){
+    body{
+        background-color: lemonchiffon;
+    }
+    header{
+        flex-direction: column;
+    }
+    nav ul{
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+}
+form{
+    max-width: 800px;
+    margin: 20px 0 20px 50px;
+    border: 1px solid khaki;
+    border-radius: 5px;
+    box-shadow: 0px 2px 4px purple;
+    padding: 20px;
+
+}
+form label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+form input,
+form textarea{
+    width: 100%;
+    margin-bottom: 15px;
+    border: 1px solid khaki;
+    border-radius: 5px;
+}
+form textarea{
+    height: 100px;
+}
+form button{
+    background-color: purple;
+    border: none;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    color: gold;
+    font-weight: bold;
+    font-size: 18px;
+}
+.services{
+    margin: 40px 40px;
+    line-height: 1.8;
+}
+.services h2{
+    color: teal;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.services ul{
+    list-style-type: disc;
+    margin-left: 20px;
+}
